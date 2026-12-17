@@ -1,0 +1,10 @@
+{
+  "name": "export-libre",
+  "version": "1.0.0",
+  "description": "Exporte tes projets et ton environnement Claude (consignes, mémoire, skills, MCP) dans des formats ouverts, pour continuer sans Claude ni abonnement avec des outils libres comme opencode et des modèles locaux Ollama.",
+  "author": {
+    "name": "jab pnj"
+  },
+  "license": "MIT",
+  "keywords": ["export", "open-source", "opencode", "ollama", "agents-md", "local", "hors-ligne", "francais"]
+}

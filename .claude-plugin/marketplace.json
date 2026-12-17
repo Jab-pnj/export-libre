@@ -1,0 +1,14 @@
+{
+  "name": "export-libre",
+  "owner": {
+    "name": "jab pnj"
+  },
+  "plugins": [
+    {
+      "name": "export-libre",
+      "description": "Exporte tes projets Claude en formats ouverts pour continuer avec opencode, Ollama ou un outil maison.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
